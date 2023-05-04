@@ -1,0 +1,75 @@
+포스트맨 등에 user 1 2 3 4 전부 로그인해서 응답 확인 필요함
+
+
+## 로그인
+
+## Chat
+
+- [ ] 방이 잘 만들어지는지
+- [ ] 방 만든 사람에게 single chat joinChat이 잘 날라오는지
+- [ ] 로비에 있는 사람에게 broadcast 잘 날라오는지
+- [ ] chat 정보 변경 요청이 잘 되는지
+- [ ] chat 정보 변경에 대한 broadcast 응답이 잘 날라오는지
+- [ ] chat 입장 시 public에서 잘 입장되는지 확인
+  - [ ] chat 안에 있는 사람이 group chat joinchat 받는지 확인
+- [ ] protected 방에서 비밀번호를 입력해서 들어갈 수 있는지 확인
+- [ ] protected 방에서 비밀번호 없이 && 비밀번호를 잘못 입력했을 때 에러가 잘 날라오는지 확인
+- [ ] private 방에 invite 되는지 확인
+- [ ] private 방에 초대받은 사람이 입장되는지 확인
+- [ ] private 방에 초대받지 않은 사람이 입장되는지 확인
+- [ ] private 방에 비밀번호 없이 && 비밀번호 잘 못 입력했을 때 에러 잘 날라오는지 확인
+- [ ] 방 나가면 single chat leaveChat 날라오는지
+- [ ] 내가 마지막으로 나갈 때 broadcast deleteChat 되는지
+- [ ] admin이 나갈 때 broadcast setAdmin 잘 되는지
+- [ ] admin이 나갈 때 group leavechat 오는지
+- [ ] sendMessage 잘 되는지
+- [ ] 채팅방 접속 아닌 상태에서 메세지 보내보기 (안보내져야함)
+- [ ] admin이나 오너가 kick유저 되는지 (kick당한 사람이 나가져야함)
+- [ ] 방에 접속한 일반유저가 kick유저 되는지 (안되야함)
+- [ ] 방에 접속하지 않은 일반유저가 kick유저 되는지 (안되야함)
+- [ ] admin이나 오너가 mute유저 되는지
+- [ ] 방에 접속한 일반유저가 mute유저 되는지 (안되야함)
+- [ ] 방에 접속하지 않은 일반유저가 mute유저 되는지 (안되야함)
+- [ ] DM 받는사람한테 DM 잘 날라오는지
+- [ ] 아무 채팅방에도 속해있지 않은 사람에게 DM 날라아ㅗ는지 (안날라와야함)
+- [ ] 나와 다른 채팅방에 속한 사람에게 DM 날라아ㅗ는지 (안날라와야함)
+
+
+
+
+## User
+
+- [ ] 이름 바꾸면 잘 바뀌고 broadcast 되는지
+- [ ] update image 잘 바뀌고 broadcast되는지
+  - [ ] S3에 잘 저장되는지
+- [ ] follow 되는지
+- [ ] unfollow 되는지
+- [ ] block 되는지
+- [ ] block된 사람이 메세지 채팅방에 보낼 때 보이는지 안보이는지
+- [ ] block된 사람이 DM 나한테 보낼 때 보이는지 안보이는지
+
+
+## Game
+
+- [ ] create 게임 되는지
+- [ ] create 게임 하면 broadcast로 남들에게 다 가는지
+- [ ] create 게임 하면 나에게 single create게임 날라오는지
+- [ ] joingame 했을 때 방 정보 잘 날라오는지
+- [ ] 이미 방에 있는 사람이 joingame 그룹으로 누가 들어왔는지 알 수 있는지
+- [ ] wathch게임 햇을 때 방 정보 잘 날라오는지
+- [ ] 이미 방에 있는 사람이 watchgame 들어온사람 누가왔는지 알수 있는지
+- [ ] leavegame 하면 잘 나가지는지
+- [ ] 게임 시작 전, 내가 마지막으로 나갈 때 delete되는지
+  - [ ] 방에 접속해있지 않은 사람
+  - [ ] 방에 접속해있는사람 (2개 받아야함)
+- [ ] 나가는 사람이 방의 오너도 ㅗ아니고 방에 누군가 있을때 누가나갔는지 알 수 있는지
+- [ ] startgame하면 게임 시작 되는지
+- [ ] movepaddle하면 group 잘 날라오는지
+- [ ] 게임 시작 안했느데 movepaddle 되는지 (안되야함)
+- [ ] 게임 참여 안한사람이 movepaddle 되는지 (안되야함)
+- [ ] watcher가 보냈는데 movepaddle 되는지 (안되야함)
+
+
+
+
+
