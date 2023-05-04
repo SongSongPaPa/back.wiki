@@ -5,13 +5,14 @@
 
 ## Chat
 
-- [ ] 방이 잘 만들어지는지
-- [ ] 방 만든 사람에게 single chat joinChat이 잘 날라오는지
-- [ ] 로비에 있는 사람에게 broadcast 잘 날라오는지
+- [x] 방이 잘 만들어지는지
+- [x] 방 만든 사람에게 single chat joinChat이 잘 날라오는지
+- [x] 로비에 있는 사람에게 broadcast 잘 날라오는지
 - [ ] chat 정보 변경 요청이 잘 되는지
 - [ ] chat 정보 변경에 대한 broadcast 응답이 잘 날라오는지
 - [ ] chat 입장 시 public에서 잘 입장되는지 확인
   - [ ] chat 안에 있는 사람이 group chat joinchat 받는지 확인
+- [ ] public이ㄴ데 비번 보내면?
 - [ ] protected 방에서 비밀번호를 입력해서 들어갈 수 있는지 확인
 - [ ] protected 방에서 비밀번호 없이 && 비밀번호를 잘못 입력했을 때 에러가 잘 날라오는지 확인
 - [ ] private 방에 invite 되는지 확인
