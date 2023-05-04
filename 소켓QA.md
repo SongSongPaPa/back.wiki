@@ -40,6 +40,7 @@
 ## User
 
 - [ ] 이름 바꾸면 잘 바뀌고 broadcast 되는지
+- [ ] 중복된 이름 예외처리 되어있는지
 - [ ] update image 잘 바뀌고 broadcast되는지
   - [ ] S3에 잘 저장되는지
 - [ ] follow 되는지
