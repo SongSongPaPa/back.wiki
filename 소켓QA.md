@@ -13,20 +13,20 @@
 - [x] chat 입장 시 public에서 잘 입장되는지 확인
   - [x] chat 안에 있는 사람이 group chat joinchat 받는지 확인
 - [x] public이ㄴ데 비번 보내면?
-- [ ] protected나 priovate인데 password 안넣고 create하면?
-- [ ] protected 방에서 비밀번호를 입력해서 들어갈 수 있는지 확인
-- [ ] protected 방에서 비밀번호 없이 && 비밀번호를 잘못 입력했을 때 에러가 잘 날라오는지 확인
-- [ ] private 방에 invite 되는지 확인
-- [ ] private 방에 초대받은 사람이 입장되는지 확인
-- [ ] private 방에 초대받지 않은 사람이 입장되는지 확인
-- [ ] private 방에 비밀번호 없이 && 비밀번호 잘 못 입력했을 때 에러 잘 날라오는지 확인
-- [ ] 방 나가면 single chat leaveChat 날라오는지
-- [ ] 내가 마지막으로 나갈 때 broadcast deleteChat 되는지
-- [ ] 채팅방 admin 나갔는데 방 정보 수정 잘 날라오늗지
-- [ ] admin이 나갈 때 broadcast setAdmin 잘 되는지
-- [ ] admin이 나갈 때 group leavechat 오는지
-- [ ] sendMessage 잘 되는지
-- [ ] 채팅방 접속 아닌 상태에서 메세지 보내보기 (안보내져야함)
+- [x] protected나 priovate인데 password 안넣고 create하면? (안되는거확인함)
+- [x] protected 방에서 비밀번호를 입력해서 들어갈 수 있는지 확인
+- [x] protected 방에서 비밀번호 없이 && 비밀번호를 잘못 입력했을 때 에러가 잘 날라오는지 확인
+- [x] private 방에 invite 되는지 확인
+- [x] private 방에 초대받은 사람이 입장되는지 확인
+- [x] private 방에 초대받지 않은 사람이 입장되는지 확인 (안되는거확인함)
+- [x] 방 나가면 single chat leaveChat 날라오는지
+- [x] 내가 마지막으로 나갈 때 broadcast deleteChat 되는지
+- [x] 채팅방 admin 나갔는데 방 정보 수정 잘 날라오늗지
+- [x] admin이 나갈 때 broadcast setAdmin 잘 되는지
+- [x] admin이 나갈 때 group leavechat 오는지
+- [x] sendMessage 잘 되는지
+- [x] 다른 채팅ㄴ방 접속한 사람이 다른 채팅방 접속하려 한다면?
+- [x] 채팅방 접속 아닌 상태에서 메세지 보내보기 (안보내져야함)
 - [ ] admin이나 오너가 kick유저 되는지 (kick당한 사람이 나가져야함)
 - [ ] 방에 접속한 일반유저가 kick유저 되는지 (안되야함)
 - [ ] 방에 접속하지 않은 일반유저가 kick유저 되는지 (안되야함)
@@ -36,6 +36,7 @@
 - [ ] DM 받는사람한테 DM 잘 날라오는지
 - [ ] 아무 채팅방에도 속해있지 않은 사람에게 DM 날라아ㅗ는지 (안날라와야함)
 - [ ] 나와 다른 채팅방에 속한 사람에게 DM 날라아ㅗ는지 (안날라와야함)
+
 
 
 
