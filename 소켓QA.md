@@ -74,5 +74,7 @@
 
 
 
+- [ ] usetSocketDto에 날라오는 name이 nick인지
+
 
 
