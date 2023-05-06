@@ -61,10 +61,13 @@
 
 ## Game
 
-- [ ] create 게임 되는지
-- [ ] create 게임 하면 broadcast로 남들에게 다 가는지
-- [ ] create 게임 하면 나에게 single create게임 날라오는지
-- [ ] joingame 했을 때 방 정보 잘 날라오는지
+- [x] create 게임 되는지
+- [x] createGame 시 name 보낼때와 안보낼때 둘 다 잘 되는지
+- [x] create 게임 하면 broadcast로 남들에게 다 가는지
+- [x] create 게임 하면 나에게 single create게임 날라오는지
+- [x] joingame 했을 때 방 정보 잘 날라오는지
+- [ ] 이미 게임에 player로 참가중인 사람에게 group join 잘 날라오는지 ❌
+- [ ] 이미 게임에 watcher로 참가중인 사람에게 group join 잘 날라오는지 ❌
 - [ ] 이미 방에 있는 사람이 joingame 그룹으로 누가 들어왔는지 알 수 있는지
 - [ ] wathch게임 햇을 때 방 정보 잘 날라오는지
 - [ ] 이미 방에 있는 사람이 watchgame 들어온사람 누가왔는지 알수 있는지
