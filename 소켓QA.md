@@ -19,7 +19,7 @@
 - [x] private 방에 invite 되는지 확인
 - [x] private 방에 초대받은 사람이 입장되는지 확인
 - [x] private 방에 초대받지 않은 사람이 입장되는지 확인 (안되는거확인함)
-- [ ] protected에서 invite받으면 비번없어도 되는지
+- [x] protected에서 invite받으면 비번없어도 되는지
 - [x] 방 나가면 single chat leaveChat 날라오는지
 - [x] 내가 마지막으로 나갈 때 broadcast deleteChat 되는지
 - [x] 채팅방 admin 나갔는데 방 정보 수정 잘 날라오늗지
@@ -40,7 +40,7 @@
 - [x] DM 받는사람한테 DM 잘 날라오는지
 - [x] 아무 채팅방에도 속해있지 않은 사람에게 DM 날라아ㅗ는지 (안날라와야함)
 - [x] 나와 다른 채팅방에 속한 사람에게 DM 날라아ㅗ는지 (안날라와야함)
-- [ ] kick당한 사람의 chat 데이터 잘 undefined하는지
+- [x] kick당한 사람의 chat 데이터 잘 undefined하는지
 
 
 
